@@ -1,0 +1,44 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "suppsquared:flag",
+      "flag": "plaques"
+    }
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "suppsquared:flag",
+      "flag": "plaques"
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_ingots_gold": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#c:ingots/gold"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "suppsquared:gold_plaque"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_ingots_gold"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "suppsquared:gold_plaque"
+    ]
+  }
+}

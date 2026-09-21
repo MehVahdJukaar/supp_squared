@@ -1,0 +1,44 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "suppsquared:flag",
+      "flag": "lanterns"
+    }
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "suppsquared:flag",
+      "flag": "lanterns"
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_shroomlight": {
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:shroomlight"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "suppsquared:crimson_lantern"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_shroomlight"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "suppsquared:crimson_lantern"
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "supplementaries:flag",
+      "flag": "wattle_and_daub"
+    }
+  ],
+  "fabric:load_conditions": [
+    {
+      "condition": "supplementaries:flag",
+      "flag": "wattle_and_daub"
+    }
+  ],
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_wattle_and_daubs": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#supplementaries:wattle_and_daubs"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "suppsquared:daub_frame_stairs"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_wattle_and_daubs"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "suppsquared:daub_frame_stairs"
+    ]
+  }
+}
