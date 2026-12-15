@@ -1,10 +1,13 @@
 package net.mehvahdjukaar.suppsquared.common;
 
+import net.mehvahdjukaar.moonlight.api.resources.ResType;
 import net.mehvahdjukaar.moonlight.api.resources.SimpleTagBuilder;
+import net.mehvahdjukaar.moonlight.api.resources.StaticResource;
 import net.mehvahdjukaar.moonlight.api.resources.pack.DynamicServerResourceProvider;
 import net.mehvahdjukaar.moonlight.api.resources.pack.PackGenerationStrategy;
 import net.mehvahdjukaar.moonlight.api.resources.pack.ResourceGenTask;
 import net.mehvahdjukaar.moonlight.api.resources.pack.ResourceSink;
+import net.mehvahdjukaar.moonlight.api.set.BlocksColorAPI;
 import net.mehvahdjukaar.moonlight.api.set.wood.VanillaWoodTypes;
 import net.mehvahdjukaar.moonlight.api.util.Utils;
 import net.mehvahdjukaar.supplementaries.Supplementaries;
@@ -12,6 +15,7 @@ import net.mehvahdjukaar.suppsquared.SuppSquared;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.packs.resources.ResourceManager;
+import net.minecraft.world.item.DyeColor;
 
 import java.util.Collection;
 import java.util.List;
@@ -47,9 +51,22 @@ public class ServerPackProvider extends DynamicServerResourceProvider {
             sink.addTag(builder, Registries.ITEM);
 
             addItemShelfRecipes(manager, sink);
+
+            addSackContainerProviders(manager, sink);
         });
     }
 
+
+    //item interactions compat. vanilla colors ship as files, modded dye colors get made from the white one
+    private void addSackContainerProviders(ResourceManager manager, ResourceSink sink) {
+        StaticResource white = StaticResource.getOrLog(manager,
+                ResType.JSON.getPath(SuppSquared.res("item_contents_provider/sack_white")));
+        if (white == null) return;
+        for (var c : BlocksColorAPI.SORTED_COLORS) {
+            if (c == DyeColor.WHITE) continue;
+            sink.addSimilarJsonResource(manager, white, "white", c.getName());
+        }
+    }
 
     private void addItemShelfRecipes(ResourceManager manager, ResourceSink sink) {
         // Use our own oak recipe (which uses oak_slab specifically) as the template.

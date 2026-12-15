@@ -1,12 +1,8 @@
 package net.mehvahdjukaar.suppsquared.fabric;
 
 import net.fabricmc.api.ModInitializer;
-import net.mehvahdjukaar.moonlight.api.platform.ClientHelper;
-import net.mehvahdjukaar.moonlight.api.platform.PlatHelper;
 import net.mehvahdjukaar.supplementaries.configs.CommonConfigs;
-import net.mehvahdjukaar.supplementaries.fabric.SupplementariesFabric;
 import net.mehvahdjukaar.suppsquared.SuppSquared;
-import net.mehvahdjukaar.suppsquared.SuppSquaredClient;
 
 public class SuppSquaredFabric implements ModInitializer {
 

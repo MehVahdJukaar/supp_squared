@@ -53,5 +53,7 @@
   "block.suppsquared.copper_lantern": "銅のランタン",
   "block.suppsquared.crimson_lantern": "真紅のランタン",
   "block.suppsquared.gold_lantern": "金のランタン",
-  "block.suppsquared.brass_lantern": "真鍮のランタン"
+  "block.suppsquared.brass_lantern": "真鍮のランタン",
+  "tag.block.suppsquared.item_shelves": "Item Shelves",
+  "tag.block.suppsquared.plaques": "Plaques"
 }

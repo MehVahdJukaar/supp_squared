@@ -53,5 +53,7 @@
   "block.suppsquared.copper_lantern": "铜灯笼",
   "block.suppsquared.crimson_lantern": "绯红灯笼",
   "block.suppsquared.gold_lantern": "金灯笼",
-  "block.suppsquared.brass_lantern": "黄铜灯笼"
+  "block.suppsquared.brass_lantern": "黄铜灯笼",
+  "tag.block.suppsquared.item_shelves": "Item Shelves",
+  "tag.block.suppsquared.plaques": "Plaques"
 }

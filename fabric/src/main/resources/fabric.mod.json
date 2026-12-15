@@ -18,6 +18,9 @@
   "entrypoints": {
     "main": [
       "net.mehvahdjukaar.suppsquared.fabric.SuppSquaredFabric"
+    ],
+    "modmenu": [
+      "net.mehvahdjukaar.suppsquared.fabric.ModMenuCompat"
     ]
   },
   "depends": {

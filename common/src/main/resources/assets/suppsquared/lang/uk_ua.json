@@ -55,5 +55,7 @@
   "block.suppsquared.daub_vertical_slab": "Вертикальна плита зі штукатурки",
   "block.suppsquared.daub_frame_stairs": "Сходи зі штукатурки в дерев'яній рамі",
   "block.suppsquared.daub_frame_slab": "Плита зі штукатурки в дерев'яній рамі",
-  "block.suppsquared.daub_frame_vertical_slab": "Вертикальна плита зі штукатурки в дерев'яній рамі"
+  "block.suppsquared.daub_frame_vertical_slab": "Вертикальна плита зі штукатурки в дерев'яній рамі",
+  "tag.block.suppsquared.item_shelves": "Item Shelves",
+  "tag.block.suppsquared.plaques": "Plaques"
 }

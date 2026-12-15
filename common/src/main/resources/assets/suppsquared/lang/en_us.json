@@ -53,5 +53,7 @@
   "block.suppsquared.copper_lantern": "Copper Lantern",
   "block.suppsquared.crimson_lantern": "Crimson Lantern",
   "block.suppsquared.gold_lantern": "Gold Lantern",
-  "block.suppsquared.brass_lantern": "Brass Lantern"
+  "block.suppsquared.brass_lantern": "Brass Lantern",
+  "tag.block.suppsquared.item_shelves": "Item Shelves",
+  "tag.block.suppsquared.plaques": "Plaques"
 }

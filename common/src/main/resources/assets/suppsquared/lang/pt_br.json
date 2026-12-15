@@ -53,5 +53,7 @@
   "block.suppsquared.copper_lantern": "Lampião de Cobre",
   "block.suppsquared.crimson_lantern": "Lampião Escarlate",
   "block.suppsquared.gold_lantern": "Lampião Dourado",
-  "block.suppsquared.brass_lantern": "Lampião de Latão"
+  "block.suppsquared.brass_lantern": "Lampião de Latão",
+  "tag.block.suppsquared.item_shelves": "Item Shelves",
+  "tag.block.suppsquared.plaques": "Plaques"
 }

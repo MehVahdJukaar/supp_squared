@@ -44,5 +44,7 @@
   "block.suppsquared.daub_vertical_slab": "Вертикальная известняковая плита",
   "block.suppsquared.daub_frame_stairs": "Известняковые ступеньки в раме",
   "block.suppsquared.daub_frame_slab": "Известняковая плита в раме",
-  "block.suppsquared.daub_frame_vertical_slab": "Вертикальная известняковая плита в раме"
+  "block.suppsquared.daub_frame_vertical_slab": "Вертикальная известняковая плита в раме",
+  "tag.block.suppsquared.item_shelves": "Item Shelves",
+  "tag.block.suppsquared.plaques": "Plaques"
 }
