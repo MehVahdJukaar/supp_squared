@@ -1,4 +1,3 @@
-- misc fixes
-- Fixed #72
-- Fixed #73
-- Fixed #76
+- item shelves can be used as fuel
+- fixed long text getting cut off on plaques
+- fixed brass lantern missing from creative tab
