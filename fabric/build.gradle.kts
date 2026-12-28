@@ -13,12 +13,13 @@ loom {
 }
 
 val moonlight_version: String by extra
+val supplementaries_version: String by extra
 val cloth_version: String by extra
 
 dependencies {
     modImplementation("net.mehvahdjukaar:moonlight-fabric:${moonlight_version}")
 
-    modImplementation("curse.maven:supplementaries-412082:8044264")
+    modImplementation("net.mehvahdjukaar:supplementaries-fabric:${supplementaries_version}")
 
     modImplementation("me.shedaniel.cloth:cloth-config-fabric:${cloth_version}") {
         exclude(group = "net.fabricmc.fabric-api")

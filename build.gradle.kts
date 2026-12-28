@@ -1,9 +1,9 @@
 
 plugins {
-    id("com.possible-triangle.core") version "1.4.259"
-    id("com.possible-triangle.common") version "1.4.259" apply false
-    id("com.possible-triangle.fabric") version "1.4.259" apply false
-    id("com.possible-triangle.neoforge") version "1.4.259" apply false
+    id("com.possible-triangle.core") version "1.4.265"
+    id("com.possible-triangle.common") version "1.4.265" apply false
+    id("com.possible-triangle.fabric") version "1.4.265" apply false
+    id("com.possible-triangle.neoforge") version "1.4.265" apply false
     id("net.mehvahdjukaar.candlelight") version "1.2.7" apply false
 }
 
