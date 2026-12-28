@@ -14,10 +14,10 @@ val moonlight_version: String by extra
 val supplementaries_version: String by extra
 
 dependencies {
-    modCompileOnly("net.mehvahdjukaar:moonlight-neoforge:${moonlight_version}")
+    modCompileOnly("net.mehvahdjukaar:moonlight-common:${moonlight_version}")
     accessTransformers("net.mehvahdjukaar:moonlight-neoforge:${moonlight_version}")
 
-    modImplementation("net.mehvahdjukaar:supplementaries-neoforge:${supplementaries_version}")
+    modImplementation("net.mehvahdjukaar:supplementaries-common:${supplementaries_version}")
 }
 
 tasks.withType<JavaCompile>().configureEach {

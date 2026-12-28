@@ -55,5 +55,10 @@
   "block.suppsquared.gold_lantern": "Gold Lantern",
   "block.suppsquared.brass_lantern": "Brass Lantern",
   "tag.block.suppsquared.item_shelves": "Item Shelves",
-  "tag.block.suppsquared.plaques": "Plaques"
+  "tag.block.suppsquared.plaques": "Plaques",
+  "suppsquared.configuration.features": "Features",
+  "suppsquared.configuration.features.plaques": "Plaques",
+  "suppsquared.configuration.features.plaques.description": "Enable plaques",
+  "suppsquared.configuration.features.lanterns": "Lanterns",
+  "suppsquared.configuration.features.lanterns.description": "Enable lanterns"
 }
