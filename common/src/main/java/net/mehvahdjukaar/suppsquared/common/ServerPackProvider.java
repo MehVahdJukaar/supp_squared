@@ -39,16 +39,19 @@ public class ServerPackProvider extends DynamicServerResourceProvider {
 
             //------item shelves-----
             SimpleTagBuilder builder = SimpleTagBuilder.of(SuppSquared.res("item_shelves"));
+            SimpleTagBuilder burnable = SimpleTagBuilder.of(SuppSquared.res("burnable_item_shelves"));
 
             SuppSquared.ITEM_SHELVES.forEach((wood, sign) -> {
                 builder.addEntry(sign);
                 if (wood != VanillaWoodTypes.OAK) {
                     sink.addSimpleBlockLootTable(sign);
+                    if (wood.canBurn()) burnable.addEntry(sign);
                 }
             });
 
             sink.addTag(builder, Registries.BLOCK);
             sink.addTag(builder, Registries.ITEM);
+            sink.addTag(burnable, Registries.ITEM);
 
             addItemShelfRecipes(manager, sink);
 

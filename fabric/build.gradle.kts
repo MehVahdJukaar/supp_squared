@@ -24,12 +24,12 @@ dependencies {
     modImplementation("me.shedaniel.cloth:cloth-config-fabric:${cloth_version}") {
         exclude(group = "net.fabricmc.fabric-api")
     }
-    modImplementation("curse.maven:yacl-667299:4574163")
+    modImplementation("curse.maven:yacl-667299:7437855")
 
-    modCompileOnly("com.terraformersmc:modmenu:4.0.6") {
+    modCompileOnly("com.terraformersmc:modmenu:11.0.5") {
         exclude(module = "fabric-api")
     }
 
-    modRuntimeOnly("maven.modrinth:frozenlib:1.9.1-mc1.21.1")
-    modRuntimeOnly("maven.modrinth:wilder-wild:3.0.4-mc1.21.1")
+    modRuntimeOnly("maven.modrinth:frozenlib:2.2.4-mc1.21.1")
+    modRuntimeOnly("maven.modrinth:wilder-wild:4.2.1-mc1.21.1")
 }

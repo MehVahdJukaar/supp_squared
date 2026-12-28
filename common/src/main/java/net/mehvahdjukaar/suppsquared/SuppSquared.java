@@ -67,7 +67,6 @@ public class SuppSquared {
         return ResourceLocation.fromNamespaceAndPath(MOD_ID, name);
     }
     //TODO: figure out why keys areant obfuscared
-    //TODO: burn times
 
     public static Supplier<Boolean> PLAQUES;
     public static Supplier<Boolean> LANTERNS;
@@ -157,7 +156,7 @@ public class SuppSquared {
             event.addAfter(CreativeModeTabs.FUNCTIONAL_BLOCKS, i -> i.is(ModRegistry.ITEM_SHELF.get().asItem()), array);
         }
         if (LANTERNS.get()) {
-            if (isTagOn("c:brass_ingots") || isTagOn("forge:ingots/brass")) {
+            if (isTagOn("c:ingots/brass")) {
                 event.addAfter(CreativeModeTabs.FUNCTIONAL_BLOCKS, i -> i.is(Items.SOUL_LANTERN),
                         BRASS_LANTERN.get());
             }
@@ -385,7 +384,7 @@ public class SuppSquared {
             if (candles == 1) return S2_FLOOR_1;
             if (candles == 3) return direction.getAxis() == Direction.Axis.Z ? S2_FLOOR_3 : S2_FLOOR_3f;
         }
-        return CandleHolderBlock.getParticleOffsets(state);
+        return CandleHolderBlock.getDefaultParticleOffsets(state);
     }
 }
 

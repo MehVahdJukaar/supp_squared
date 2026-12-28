@@ -1,0 +1,8 @@
+{
+  "moonlight_parse_on_fabric": true,
+  "values": {
+    "#suppsquared:burnable_item_shelves": {
+      "burn_time": 100
+    }
+  }
+}

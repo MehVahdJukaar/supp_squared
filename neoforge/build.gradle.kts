@@ -16,21 +16,21 @@ dependencies {
 
     modImplementation("net.mehvahdjukaar:supplementaries-neoforge:${supplementaries_version}")
 
-    modCompileOnly("curse.maven:jei-238222:7420587")
+    modCompileOnly("curse.maven:jei-238222:9882346")
 
-    modImplementation("curse.maven:forgified-fabric-api-889079:6289153")
-    modCompileOnly("curse.maven:configured-457570:5180900")
+    modImplementation("curse.maven:forgified-fabric-api-889079:9195559")
+    modCompileOnly("curse.maven:configured-457570:7276577")
 
-    modCompileOnly("curse.maven:quark-243121:5594847")
-    modCompileOnly("curse.maven:zeta-968868:5597406")
+    modCompileOnly("curse.maven:quark-243121:10608123")
+    modCompileOnly("curse.maven:zeta-968868:9804404")
 
-    modCompileOnly("curse.maven:emi-580555:5704405")
+    modCompileOnly("curse.maven:emi-580555:8081408")
 
-    modRuntimeOnly("curse.maven:biomes-o-plenty-220318:5645384")
-    modRuntimeOnly("curse.maven:terrablender-neoforge-940057:5864140")
-    modRuntimeOnly("curse.maven:glitchcore-955399:5660740")
+    modRuntimeOnly("curse.maven:biomes-o-plenty-220318:8288121")
+    modRuntimeOnly("curse.maven:terrablender-neoforge-940057:6054947")
+    modRuntimeOnly("curse.maven:glitchcore-955399:8109792")
 
-    implementation("org.jetbrains:annotations:22.0.0")
+    implementation("org.jetbrains:annotations:26.1.0")
 }
 
 sourceSets.named("main") {
