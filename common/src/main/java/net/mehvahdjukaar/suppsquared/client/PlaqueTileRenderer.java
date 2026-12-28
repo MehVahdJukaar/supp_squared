@@ -8,7 +8,6 @@ import net.mehvahdjukaar.supplementaries.client.TextUtils;
 import net.mehvahdjukaar.supplementaries.common.block.TextHolder;
 import net.mehvahdjukaar.suppsquared.common.PlaqueBlock;
 import net.mehvahdjukaar.suppsquared.common.PlaqueBlockTile;
-import net.minecraft.ChatFormatting;
 import net.minecraft.client.Camera;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Font;
@@ -54,8 +53,7 @@ public class PlaqueTileRenderer implements BlockEntityRenderer<PlaqueBlockTile> 
         poseStack.scale(f, -f, f);
 
         var textProperties = TextUtil.renderProperties(textHolder.getColor(), textHolder.hasGlowingText(),
-                combinedLightIn,
-                textHolder.supplementaries$isAntique() ? Style.EMPTY : Style.EMPTY.applyFormat(ChatFormatting.BOLD),
+                combinedLightIn, Style.EMPTY,
                 state.getValue(PlaqueBlock.FACING).step(),
                 new LOD(camera, tile.getBlockPos())::isVeryNear);
 

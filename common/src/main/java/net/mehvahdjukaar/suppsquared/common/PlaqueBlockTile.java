@@ -10,6 +10,7 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.nbt.CompoundTag;
+import net.minecraft.network.chat.Style;
 import net.minecraft.network.protocol.game.ClientboundBlockEntityDataPacket;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.Level;
@@ -35,7 +36,7 @@ public class PlaqueBlockTile extends BlockEntity implements ITextHolderProvider,
 
     public PlaqueBlockTile(BlockPos pos, BlockState state) {
         super(SuppSquared.PLAQUE_TILE.get(), pos, state);
-        this.textHolder = new TextHolder(MAX_LINES, MAX_WIDTH);
+        this.textHolder = new TextHolder(MAX_LINES, MAX_WIDTH, Style.EMPTY.withBold(true));
     }
 
     @Override
