@@ -54,6 +54,11 @@
   "block.suppsquared.crimson_lantern": "绯红灯笼",
   "block.suppsquared.gold_lantern": "金灯笼",
   "block.suppsquared.brass_lantern": "黄铜灯笼",
-  "tag.block.suppsquared.item_shelves": "Item Shelves",
-  "tag.block.suppsquared.plaques": "Plaques"
+  "tag.block.suppsquared.item_shelves": "物品架",
+  "tag.block.suppsquared.plaques": "牌板",
+  "suppsquared.configuration.features": "特性",
+  "suppsquared.configuration.features.plaques": "牌板",
+  "suppsquared.configuration.features.plaques.description": "启用牌板",
+  "suppsquared.configuration.features.lanterns": "灯笼",
+  "suppsquared.configuration.features.lanterns.description": "启用灯笼"
 }
